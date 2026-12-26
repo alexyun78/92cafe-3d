@@ -1,0 +1,19 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="icon" href="data:,"><meta name="description" content="카페를 걸어 다니며 시간별 햇빛과 조명 9가지를 비교해 보세요."><meta property="og:title" content="92도씨 로스터리 조명 시뮬레이터"><meta property="og:description" content="카페를 걸어 다니며 시간별 햇빛과 조명 9가지를 비교해 보세요."><meta property="og:type" content="website"><meta property="og:image" content="https://alexyun78.github.io/92cafe-3d/og.jpg"><title>92도씨 로스터리 조명 시뮬레이터</title>  <script type="module" crossorigin src="./assets/index-DitVzXvs.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CfIybmeE.css">
+</head>
+<body><canvas id="c" aria-label="92도씨 로스터리 3D 공간"></canvas><div id="load"><b>92℃ ROASTERY</b><span>공간을 불러오는 중</span></div>
+<div id="joy" aria-label="이동 스틱"><i></i></div>
+<div id="ui">
+ <header><h1>92도씨 로스터리</h1><p id="now"></p></header>
+ <aside id="sets" aria-label="조명 세트"><div class="hd"><h2>조명 세트</h2><button id="fold">접기</button><button id="cmp" title="누르고 있는 동안 현재 조명">현재와 비교 <kbd>C</kbd></button></div><div id="list"></div>
+  <div id="seatBox"><div class="hd"><h2>선반 벽 좌석</h2></div><div id="seats"></div><div id="lays" hidden></div><div id="seatB"><button id="door" hidden></button><button id="bare" hidden></button></div><p id="seatT" hidden></p></div>
+  <div id="info"></div>
+  <label>밝기 <output id="dimO"></output><input id="dim" type="range" min="0" max="1.5" step="0.05"></label>
+  <label>색온도 <output id="kO"></output><input id="k" type="range" min="2000" max="6500" step="100"></label>
+  <label>눈의 적응 <output id="evO"></output><input id="ev" type="range" min="-1.5" max="1.5" step="0.1"></label>
+ </aside>
+ <section id="left"><canvas id="map" width="440" height="200" aria-label="평면도. 누르면 이동"></canvas><div id="views"></div></section>
+ <footer><button id="play" aria-label="시간 재생"></button><div id="time"><canvas id="arc" height="54"></canvas><input id="hour" type="range" min="6" max="22" step="0.05" aria-label="시각"></div>
+  <div id="season"></div></footer>
+ <div id="help"><span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> 이동</span><span><kbd>←</kbd><kbd>→</kbd> 회전</span><span><kbd>R</kbd><kbd>F</kbd> 위·아래 보기</span><span><kbd>Shift</kbd> 빠르게</span><span><kbd>1</kbd>~<kbd>9</kbd> 조명</span><span><kbd>B</kbd> 좌석</span><span><kbd>L</kbd> 배치</span><span><kbd>O</kbd> 수납문</span><span><kbd>Z</kbd><kbd>X</kbd> 시간</span><span><kbd>G</kbd> 날기 <i id="fly"></i></span><span><kbd>H</kbd> 화면만 보기</span></div>
+</div></body></html>
